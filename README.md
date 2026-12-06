@@ -77,7 +77,7 @@ GitHub Actions runs the checks twice a day and when provider data or the checker
 | DEVS.LI | Active — live claim interface; provider claims no renewal fees | OK (200) | OK (200) | OK | — | **PASS** |
 | is-a.software | Candidate — live registration not confirmed | OK (200) | OK (200) | OK | OK | **PASS** |
 
-_Last technical scan: 2026-12-06T13:39:14+00:00_
+_Last technical scan: 2026-12-06T13:40:22+00:00_
 
 A `REVIEW` result can mean a temporary outage, bot protection, rate limiting, or a changed endpoint. It is not automatic proof that the provider has shut down.
 <!-- AUTO-CHECKS:END -->

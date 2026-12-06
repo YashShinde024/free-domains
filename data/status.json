@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T13:39:14+00:00",
+  "generated_at": "2026-12-06T13:40:22+00:00",
   "scope": "HTTP reachability, homepage DNS resolution, and public GitHub repository state only",
   "warning": "PASS does not prove name availability, end-to-end signup, approval, DNS propagation, or future permanence.",
   "providers": [
@@ -43,7 +43,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:15+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "is-a-bot",
@@ -84,7 +84,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:16+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "is-a-good-dev",
@@ -125,7 +125,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:17+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "thedev-id",
@@ -162,7 +162,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:19+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "js-org",
@@ -201,7 +201,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:20+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "js-cool",
@@ -240,7 +240,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:21+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "intent-freedomain",
@@ -281,7 +281,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:23+00:00"
+      "checked_at": "2026-12-06T13:40:22+00:00"
     },
     {
       "id": "open-domains",
@@ -318,7 +318,7 @@
         "error": null
       },
       "technical_check": "REVIEW",
-      "checked_at": "2026-12-06T13:39:24+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "cluster-ws-wip-la",
@@ -339,7 +339,7 @@
       "dns": {
         "resolves": true,
         "addresses": [
-          "140.82.113.3"
+          "20.64.190.225"
         ],
         "error": null
       },
@@ -352,7 +352,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:25+00:00"
+      "checked_at": "2026-12-06T13:40:06+00:00"
     },
     {
       "id": "runs-on-dev",
@@ -373,8 +373,8 @@
       "dns": {
         "resolves": true,
         "addresses": [
-          "216.150.1.1",
-          "216.150.1.65"
+          "216.150.1.129",
+          "216.150.1.193"
         ],
         "error": null
       },
@@ -387,7 +387,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:26+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "runs-at-dev",
@@ -422,7 +422,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:29+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     },
     {
       "id": "is-a-ceo",
@@ -459,7 +459,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:30+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "openrepos",
@@ -496,7 +496,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:31+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "domains-project",
@@ -530,7 +530,7 @@
         "error": null
       },
       "technical_check": "REVIEW",
-      "checked_at": "2026-12-06T13:39:32+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     },
     {
       "id": "rweb-site",
@@ -571,7 +571,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:33+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "foo-ng",
@@ -606,7 +606,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:35+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     },
     {
       "id": "part-of-my-id",
@@ -643,7 +643,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:36+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     },
     {
       "id": "til-my-id",
@@ -664,7 +664,7 @@
       "dns": {
         "resolves": true,
         "addresses": [
-          "140.82.114.4"
+          "20.64.190.225"
         ],
         "error": null
       },
@@ -677,7 +677,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:37+00:00"
+      "checked_at": "2026-12-06T13:40:07+00:00"
     },
     {
       "id": "dnshe",
@@ -714,7 +714,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:40+00:00"
+      "checked_at": "2026-12-06T13:40:13+00:00"
     },
     {
       "id": "digitalplat",
@@ -751,7 +751,7 @@
         "error": null
       },
       "technical_check": "REVIEW",
-      "checked_at": "2026-12-06T13:39:41+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     },
     {
       "id": "devs-li",
@@ -784,7 +784,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:42+00:00"
+      "checked_at": "2026-12-06T13:40:09+00:00"
     },
     {
       "id": "is-a-software",
@@ -805,8 +805,8 @@
       "dns": {
         "resolves": true,
         "addresses": [
-          "216.198.79.1",
-          "64.29.17.1"
+          "216.198.79.65",
+          "64.29.17.65"
         ],
         "error": null
       },
@@ -819,7 +819,7 @@
         "error": null
       },
       "technical_check": "PASS",
-      "checked_at": "2026-12-06T13:39:44+00:00"
+      "checked_at": "2026-12-06T13:40:08+00:00"
     }
   ]
 }
