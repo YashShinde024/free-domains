@@ -6,6 +6,7 @@ accepting new applications. A technical PASS is not a registration guarantee.
 """
 from __future__ import annotations
 
+from concurrent.futures import ThreadPoolExecutor
 import json
 import os
 import re
@@ -157,6 +158,11 @@ def check_provider(provider: dict, token: str | None = None) -> dict:
 
 
 def build_report(providers: list[dict], token: str | None = None) -> dict:
+    # Provider probes are independent. Run a bounded number concurrently so a
+    # slow or bot-protected host does not delay every other provider in the list.
+    with ThreadPoolExecutor(max_workers=min(10, max(1, len(providers)))) as executor:
+        results = list(executor.map(lambda item: check_provider(item, token), providers))
+
     return {
         "schema_version": 1,
         "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -165,7 +171,7 @@ def build_report(providers: list[dict], token: str | None = None) -> dict:
             "PASS does not prove name availability, end-to-end signup, approval, "
             "DNS propagation, or future permanence."
         ),
-        "providers": [check_provider(provider, token) for provider in providers],
+        "providers": results,
     }
 
 
