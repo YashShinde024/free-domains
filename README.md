@@ -1,8 +1,30 @@
 # Free Domains Directory
 
-A curated directory of free domains and subdomains for developers, students, personal websites, and open-source projects.
+> A curated directory of free domains and subdomains for developers, students, personal websites, portfolios, and open-source projects.
 
-> **This is a directory, not a registrar.** We do not own these namespaces, approve registrations, provide DNS hosting, or guarantee that a requested name is available. Most offers listed here are subdomains, not independently registered top-level domains.
+Discover community-run developer namespaces and free-domain dashboards in one place. Each entry includes its namespace, official website, registration route, and important eligibility or DNS restrictions wherever those details are available.
+
+**Important:** This is an independent directory, not a registrar. We do not own these namespaces, approve applications, provide DNS hosting, or guarantee that a requested name is available. Most offers listed here are subdomains, not independently registered top-level domains.
+
+## Directory overview
+
+| Detail | Information |
+|---|---|
+| Project | Free Domains Directory |
+| Purpose | Help people discover free domain and subdomain providers |
+| Audience | Developers, students, portfolio owners, and open-source projects |
+| Coverage | Developer subdomain registries and free-domain dashboards |
+| Maintainer | [Yash Shinde](https://yashshinde.in/) |
+| Studio | [Nyxen](https://nyxen.in/) |
+| Verification | Curated research; provider registration is not guaranteed or automatically confirmed |
+| Last directory review | 6 December 2026 |
+
+## How to use this directory
+
+1. **Choose a provider** that offers a namespace suitable for your project.
+2. **Read its current terms** and check eligibility, supported DNS records, renewal rules, and hosting restrictions.
+3. **Open the official registration route** linked in the table. Some providers use GitHub pull requests; others use claim portals or dashboards.
+4. **Confirm availability directly** with the provider before building around a name. A reachable website or published registration guide does not mean a name is available or an application will be accepted.
 
 ## Developer subdomain registries
 
@@ -43,13 +65,15 @@ A curated directory of free domains and subdomains for developers, students, per
 | [Open Domains](https://open-domains.com/) | Registration moved from the archived [old GitHub registry](https://github.com/open-domains/register) to the new platform. |
 | [cluster.ws / wip.la](https://github.com/Olivr/free-domain) | The maintainer reported that the service was not working because of a DNS record limit. Do not assume registration is available. |
 
-## Important verification notes
+## Verification and transparency
+
+This directory is based on public provider information and a manual research review. It is not a live registration checker, and no end-to-end test registration has been completed for every provider.
 
 - A working homepage does not prove that registrations are open.
 - A published registration guide or GitHub repository does not guarantee that a request will be accepted.
 - Provider terms, supported DNS records, renewal policies, and available suffixes can change without notice.
-- No end-to-end test registration has been performed for every provider in this directory.
-- The directory was reviewed on **6 December 2026**. This is a research snapshot, not a live availability monitor.
+- The listing is informational and does not constitute an endorsement, guarantee, or affiliation with any provider.
+- The directory was reviewed on **6 December 2026**. Recheck all conditions with the provider before relying on an entry.
 
 ## More discovery resources
 
