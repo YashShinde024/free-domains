@@ -1,0 +1,9 @@
+[project]
+name = "free-domains-directory-checker"
+version = "1.0.0"
+description = "Health checker for a community-maintained directory of free domain providers"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.ruff]
+line-length = 100
