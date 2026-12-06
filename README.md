@@ -62,6 +62,14 @@ The following repositories are directories or research resources, **not domain p
 - [wdhdev/free-for-life](https://github.com/wdhdev/free-for-life) — free software and services list with a Domains section.
 - [WebSnifferHQ/subdomain-providers](https://github.com/WebSnifferHQ/subdomain-providers) — includes DDNS and hosted subdomains as well as developer namespaces.
 
+## Maintainer
+
+Maintained by **[Yash Shinde](https://yashshinde.in/)**, founder of **[Nyxen](https://nyxen.in/)**. This is an independently curated directory; inclusion does not imply endorsement or affiliation with any provider listed above.
+
+- **Connect with Yash:** [GitHub](https://github.com/YashShinde024) · [X / Twitter](https://x.com/yash_shinde_024) · [LinkedIn](https://linkedin.com/in/yashshinde024) · [Portfolio](https://yashshinde.in/)
+- **Explore Nyxen:** [Website](https://nyxen.in/) · [Product directory](https://info.nyxen.in/) · [X](https://x.com/buildnyxen) · [Instagram](https://instagram.com/buildnyxen) · [YouTube](https://youtube.com/@BuildNyxen)
+- **Nyxen products:** [Venz AI](https://venzai.tech/) · [NyChat](https://nychat.nyxen.in/) · [Rankly](https://rankly.nyxen.in/) · [Audify](https://audify.nyxen.in/)
+
 ## Contribute
 
 Found a provider or noticed outdated information? Open an issue or submit a pull request updating this README. Include the provider's official website, direct registration link, available zones, registration method, eligibility, restrictions, and a source supporting the information.
