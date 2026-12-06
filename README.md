@@ -52,7 +52,34 @@ See [the research audit](docs/research-audit.md) for the additional repositories
 GitHub Actions runs the checks twice a day and when provider data or the checker changes. It records homepage and registration-page HTTP reachability, homepage DNS resolution, and public GitHub repository state where a repo is listed.
 
 <!-- AUTO-CHECKS:START -->
-The first automated scan will be published after this repository is pushed and its GitHub Actions workflow runs.
+| Provider | Curated status | Website | Registration page | DNS | GitHub repo | Technical check |
+|---|---|---:|---:|---:|---:|---:|
+| is-a.dev | Active | OK (200) | OK (200) | OK | OK | **PASS** |
+| is-a.bot | Active | OK (200) | OK (200) | OK | OK | **PASS** |
+| is-a-good.dev | Active — restricted use | OK (200) | OK (200) | OK | OK | **PASS** |
+| thedev.id | Active | OK (200) | OK (200) | OK | OK | **PASS** |
+| JS.ORG | Active — JavaScript projects only | OK (200) | OK (200) | OK | OK | **PASS** |
+| js.cool / Willin Free Domains | Active — approval-based | OK (200) | OK (200) | OK | OK | **PASS** |
+| Intent FreeDomain | Active — zone restrictions apply | OK (200) | OK (200) | OK | OK | **PASS** |
+| Open Domains | Migration — registration moved | OK (200) | OK (200) | OK | Archived | **REVIEW** |
+| cluster.ws / wip.la | Unavailable — maintainer notice | OK (200) | OK (200) | OK | OK | **PASS** |
+| runs-on.dev | Active — claim page published; no test claim | OK (200) | OK (200) | OK | OK | **PASS** |
+| runs-at.dev | Active — claim page published; no test claim | OK (200) | OK (200) | OK | OK | **PASS** |
+| is-a.ceo | Active — registration instructions published | OK (200) | OK (200) | OK | OK | **PASS** |
+| OpenRepos | Active — open-source projects only | OK (200) | OK (200) | OK | OK | **PASS** |
+| The Domains Project | Active — PR-based registration documented | Review | OK (200) | OK | OK | **REVIEW** |
+| rweb.site | Active — CNAME-only | OK (200) | OK (200) | OK | OK | **PASS** |
+| foo.ng | Registration instructions found — acceptance needs confirmation | OK (200) | OK (200) | OK | OK | **PASS** |
+| part-of.my.id | Active — host restrictions apply | OK (200) | OK (200) | OK | OK | **PASS** |
+| til.my.id | Registration instructions published — no separate portal confirmed | OK (200) | OK (200) | OK | OK | **PASS** |
+| DNSHE Free Domains | Active — signup page documented; no test registration | OK (200) | OK (200) | OK | OK | **PASS** |
+| DigitalPlat FreeDomain | Active — dashboard documented; no test registration | Review (403) | Review (403) | OK | OK | **REVIEW** |
+| DEVS.LI | Active — live claim interface; provider claims no renewal fees | OK (200) | OK (200) | OK | — | **PASS** |
+| is-a.software | Candidate — live registration not confirmed | OK (200) | OK (200) | OK | OK | **PASS** |
+
+_Last technical scan: 2026-12-06T13:39:14+00:00_
+
+A `REVIEW` result can mean a temporary outage, bot protection, rate limiting, or a changed endpoint. It is not automatic proof that the provider has shut down.
 <!-- AUTO-CHECKS:END -->
 
 ### What a PASS means
