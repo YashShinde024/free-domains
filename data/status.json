@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "generated_at": null,
+  "scope": "The automated scan runs after the repository is pushed to GitHub Actions.",
+  "warning": "A successful technical check does not prove name availability, end-to-end signup, approval, DNS propagation, or future permanence.",
+  "providers": []
+}
