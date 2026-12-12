@@ -54,6 +54,7 @@ Discover community-run developer namespaces and free-domain dashboards in one pl
 |---|---|---|---|
 | [DNSHE](https://www.dnshe.com/) | `.de5.net`, `.us.ci`, `.cc.cd`, `.bot.cd`* | [Signup](https://my.dnshe.com/register.php) | One-year default term with a free renewal window. Confirm suffix availability in the dashboard. |
 | [DigitalPlat FreeDomain](https://domain.digitalplat.org/) | `.dpdns.org`, `.us.kg`, `.qzz.io`, `.xx.kg`, `.qd.je`* | [Dashboard](https://dash.domain.digitalplat.org/) | Check current eligibility and available suffixes in the provider dashboard. |
+| [wwxx.uk](https://dns.wwxx.uk/) | `.wwxx.uk`, `.kk5.uk`, `.xmx.lat`, `.baba.lat` | [Dashboard](https://dns.wwxx.uk/) | Free subdomains with self-hosted authoritative DNS, DNSSEC, one-click wildcard certificates and DDNS; applications are reviewed before activation, free yearly renewal. |
 
 *Suffix lists and terms can change. Verify the exact available zones, eligibility, renewal policy, and conditions inside each provider's current dashboard before applying.
 
