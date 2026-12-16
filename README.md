@@ -47,6 +47,7 @@ Discover community-run developer namespaces and free-domain dashboards in one pl
 | [OpenRepos](https://openrepos.org/) | OpenRepos / Sourcepage namespaces | [GitHub PR](https://github.com/openrepos-org/register) | Open-source projects only; ownership and README badge checks apply. |
 | [DEVS.LI](https://devs.li/) | `*.devs.li` | [Claim portal](https://devs.li/) | Homepage offers self-service claims and states that there are no renewal fees. |
 | [Intent FreeDomain](https://int.yt/) | `.int.yt` and other zones | [Dashboard](https://panel.int.yt/) | Zone-specific access and IFP key restrictions; consult current terms. |
+| [Yunamo · Your dynamo](https://yunamo.com/) | `.loc.cc`, `.cmd.page` and other zones | [Dashboard](https://yunamo.com/) | Offers several free subdomain option with cloudflare custom namespace |
 
 ## Free domain dashboards and delegated namespaces
 
