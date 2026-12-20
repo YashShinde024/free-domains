@@ -48,6 +48,7 @@ Discover community-run developer namespaces and free-domain dashboards in one pl
 | [DEVS.LI](https://devs.li/) | `*.devs.li` | [Claim portal](https://devs.li/) | Homepage offers self-service claims and states that there are no renewal fees. |
 | [Intent FreeDomain](https://int.yt/) | `.int.yt` and other zones | [Dashboard](https://panel.int.yt/) | Zone-specific access and IFP key restrictions; consult current terms. |
 | [Yunamo · Your dynamo](https://yunamo.com/) | `.loc.cc`, `.cmd.page` and other zones | [Dashboard](https://yunamo.com/) | Offers several free subdomain option with cloudflare custom namespace |
+| [Linkora](https://linkora.top) | `*.nx1.lol`, `*.nx2.lol`, `*.6seven.site`, `*.ix1.lat`, `*.x1n.lat`, `*.devly.cyou`, `*.codely.bond`, `*.devpage.cv`, `*.view-my.cv` | [Web dashboard](https://linkora.top) | Free developer subdomains; 3 free hostnames per account, no card required. CNAME / A / AAAA / Cloudflare Tunnel to Vercel, GitHub Pages, Netlify, Fly.io, Render, Railway, VPS, localhost. |
 
 ## Free domain dashboards and delegated namespaces
 
